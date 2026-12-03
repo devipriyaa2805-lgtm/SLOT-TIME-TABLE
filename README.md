@@ -1,10 +1,13 @@
-# Ex02 Time Table
+# EX.NO: 04 Slot Time Table
+
 ## Date:
 
-## AIM
+## AIM:
+
 To write a html webpage page to display your slot timetable.
 
-## ALGORITHM
+## ALGORITHM:
+
 ### STEP 1
 Create a Django-admin Interface.
 
@@ -26,11 +29,11 @@ Add your course schedule using ```<td>``` tag.
 ### STEP 6
 Execute the program using runserver command.
 
-## PROGRAM
+## PROGRAM:
 
 
-## OUTPUT
+## OUTPUT:
 
 
-## RESULT
+## RESULT:
 The program for creating slot timetable using basic HTML tags is executed successfully.
