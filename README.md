@@ -31,7 +31,6 @@ Execute the program using runserver command.
 
 ## PROGRAM:
 
-
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
@@ -330,6 +329,7 @@ Execute the program using runserver command.
 
 </body>
 </html>
+
 
 ## OUTPUT:
 
